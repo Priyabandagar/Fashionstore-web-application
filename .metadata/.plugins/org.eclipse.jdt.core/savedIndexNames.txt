@@ -1,5 +1,0 @@
-INDEX VERSION 1.134+C:\Users\banda\OneDrive\Desktop\FASHION\.metadata\.plugins\org.eclipse.jdt.core
-1405712558.index
-2334438383.index
-3320488015.index
-1865797976.index

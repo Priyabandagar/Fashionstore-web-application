@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Extract method &apos;protected static void transaction()&apos; from &apos;ACID.main(...)&apos; to &apos;ACID&apos;&#x0D;&#x0A;- Original project: &apos;JDBCC&apos;&#x0D;&#x0A;- Method name: &apos;transaction&apos;&#x0D;&#x0A;- Destination type: &apos;ACID&apos;&#x0D;&#x0A;- Declared visibility: &apos;protected&apos;" comments="false" description="Extract method &apos;transaction&apos;" destination="0" exceptions="false" final="false" flags="786434" id="org.eclipse.jdt.ui.extract.method" input="/src&lt;{ACID.java" name="transaction" replace="false" selection="570 222" stamp="1784782724840" synchronized="false" version="1.0" visibility="4"/>
-</session>
