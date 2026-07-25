@@ -1,0 +1,247 @@
+/* ===================================================
+                 ORDERS SECTION
+=================================================== */
+
+.orders-section{
+
+    width:100%;
+    min-height:80vh;
+    background:#F5F7FB;
+
+    padding:60px 20px;
+
+}
+
+.orders-container{
+
+    width:100%;
+    max-width:1000px;
+
+    margin:0 auto;
+
+    background:#ffffff;
+    border-radius:18px;
+    padding:45px 40px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.orders-container h1{
+
+    font-size:30px;
+    color:#212121;
+    margin-bottom:30px;
+
+}
+
+/* ===================================================
+                 ORDERS TABLE
+=================================================== */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+thead tr{
+
+    background:#6C63FF;
+    color:#ffffff;
+
+}
+
+th, td{
+
+    padding:16px 18px;
+    text-align:left;
+    font-size:14.5px;
+
+}
+
+th:first-child, td:first-child{
+
+    border-top-left-radius:10px;
+    border-bottom-left-radius:10px;
+
+}
+
+th:last-child, td:last-child{
+
+    border-top-right-radius:10px;
+    border-bottom-right-radius:10px;
+
+}
+
+tbody tr{
+
+    border-bottom:1px solid #eee;
+    transition:.2s;
+
+}
+
+tbody tr:hover{
+
+    background:#F9F9FF;
+
+}
+
+td{
+
+    color:#444;
+    font-weight:500;
+
+}
+
+td:first-child{
+
+    color:#212121;
+    font-weight:600;
+
+}
+
+/* ===================================================
+                 STATUS BADGES
+=================================================== */
+
+.status-badge{
+
+    display:inline-block;
+
+    padding:5px 14px;
+    border-radius:20px;
+
+    font-size:12.5px;
+    font-weight:600;
+
+    text-transform:capitalize;
+
+}
+
+.status-processing{
+
+    background:#FFF4E5;
+    color:#B7791F;
+
+}
+
+.status-shipped{
+
+    background:#E5F0FF;
+    color:#2563EB;
+
+}
+
+.status-delivered{
+
+    background:#E6F7EA;
+    color:#1A7F37;
+
+}
+
+.status-cancelled{
+
+    background:#FFE5E5;
+    color:#D60000;
+
+}
+
+/* ===================================================
+                 VIEW BUTTON
+=================================================== */
+
+.view-btn{
+
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:8px;
+
+    background:#6C63FF;
+    color:#ffffff;
+    font-weight:600;
+    font-size:13.5px;
+
+    text-decoration:none;
+    transition:.3s;
+
+}
+
+.view-btn:hover{
+
+    background:#564DFF;
+    transform:translateY(-2px);
+
+}
+
+/* ===================================================
+                 EMPTY STATE
+=================================================== */
+
+.empty-orders{
+
+    text-align:center;
+    padding:70px 20px;
+
+}
+
+.empty-orders h2{
+
+    font-size:22px;
+    color:#212121;
+    margin-bottom:10px;
+
+}
+
+.empty-orders p{
+
+    color:#777;
+    margin-bottom:25px;
+
+}
+
+.shop-btn{
+
+    display:inline-block;
+    padding:14px 32px;
+    border-radius:10px;
+
+    background:#6C63FF;
+    color:#ffffff;
+    font-weight:600;
+    font-size:15px;
+
+    text-decoration:none;
+    transition:.3s;
+
+}
+
+.shop-btn:hover{
+
+    background:#564DFF;
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(108,99,255,.3);
+
+}
+
+/* ===================================================
+                 RESPONSIVE
+=================================================== */
+
+@media(max-width:768px){
+
+    .orders-container{
+
+        padding:30px 20px;
+        overflow-x:auto;
+
+    }
+
+    table{
+
+        min-width:650px;
+
+    }
+
+}

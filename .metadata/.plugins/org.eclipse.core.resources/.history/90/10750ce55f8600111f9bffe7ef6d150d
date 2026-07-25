@@ -1,0 +1,55 @@
+package com.tap;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.Scanner;
+
+public class student {
+
+	private static final String URL = "jdbc:mysql://localhost:3306/jdbc";
+	private static final String USERNAME = "root";
+	private static final String PASSWORD = "priya@2004";
+	private static final String INSERT_QUERY = "INSERT into student(is,name,email,dept,address)" + " Values(?,?,?,?,?)";
+
+	public static void main(String[] args) {
+		Scanner scan = new Scanner(System.in);
+
+		try {
+			Class.forName("com.mysql.cj.jdbc.Driver");
+
+			Connection connection = DriverManager.getConnection(URL, USERNAME, PASSWORD);
+
+			PreparedStatement psmt = connection.prepareStatement(INSERT_QUERY);
+
+			System.out.println("Enter the id ");
+			int id = scan.nextInt();
+			System.out.println("Enter the name ");
+			String name = scan.next();
+			System.out.println("Enter the email ");
+			String email = scan.next();
+			System.out.println("Enter the dept ");
+			String dept = scan.next();
+			System.out.println("Enter the address ");
+			String address = scan.next();
+
+			psmt.setInt(1, id);
+			psmt.setString(2, name);
+			psmt.setString(3, email);
+			psmt.setString(4, dept);
+			psmt.setString(5, address);
+
+			int i = psmt.executeUpdate();
+			System.out.println(i);
+
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

@@ -1,0 +1,106 @@
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+import java.util.Scanner;
+
+
+
+
+public class batch {
+
+	
+		private static final String url="jdbc:mysql://localhost:3306/jdbc";
+		private static final String username="root";
+		private static final String password="priya@2004";
+
+		private static final String INSERT_QUERY = "INSERT INTO employee(id,name,email,department,salary)"
+				+ " Values (?,?,?,?,?)";
+		
+		
+		
+		
+		public static void main(String[] args) {
+			Scanner scan=new Scanner(System.in);
+			
+			try {
+				Class.forName("com.mysql.cj.jdbc.Driver");
+				
+				Connection con=DriverManager.getConnection(url,username,password);
+				display(con);
+				PreparedStatement psmt=con.prepareStatement(INSERT_QUERY);
+				String choice=null;
+				do 
+				{
+					
+					System.out.println("Entre the id");
+					int id=scan.nextInt();
+					
+					
+					System.out.println("Enter the name");
+					String name=scan.next();
+					System.out.println("Enter the email");
+					String email=scan.next();
+					System.out.println("Enter the department");
+					String department=scan.next();
+					System.out.println("Entre the salary");
+					int salary=scan.nextInt();
+					
+					
+					psmt.setInt(1,id);
+					psmt.setString(2, name);
+					psmt.setString(3, email);
+					psmt.setString(4, department);
+					psmt.setInt(5,salary);
+					
+					psmt.addBatch();
+					System.out.println("Do you want to add few more employees");
+					choice=scan.next();
+				} 
+				while(choice.equals("yes"));
+				
+				
+				display(con);
+					
+				
+				
+				
+				
+				int i=psmt.executeUpdate();
+				System.out.println(i+ " Row affected");
+				
+				
+				
+				
+				
+				
+				
+				
+				
+			} catch (ClassNotFoundException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			} catch (SQLException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		
+
+	}
+
+
+
+
+		private static void display(Connection con) throws SQLException {
+			Statement stmt=con.createStatement();
+			ResultSet res=stmt.executeQuery("SELECT * FROM employee");
+			Day03.printResultSet(res);
+			
+			
+		}
+
+}
+
+

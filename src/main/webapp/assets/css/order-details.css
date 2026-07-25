@@ -1,0 +1,197 @@
+/* ===================================================
+                 ORDER DETAILS SECTION
+=================================================== */
+
+.order-details-section{
+
+    width:100%;
+    min-height:80vh;
+    background:#F5F7FB;
+
+    padding:60px 20px;
+
+}
+
+.order-details-container{
+
+    width:100%;
+    max-width:900px;
+
+    margin:0 auto;
+
+    background:#ffffff;
+    border-radius:18px;
+    padding:45px 40px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.order-details-container h1{
+
+    font-size:30px;
+    color:#212121;
+    margin-bottom:25px;
+
+}
+
+.order-details-container h2{
+
+    font-size:22px;
+    color:#212121;
+    margin:30px 0 15px;
+
+}
+
+/* ===================================================
+                 ORDER SUMMARY
+=================================================== */
+
+.order-summary{
+
+    background:#F9F9FF;
+    border-radius:12px;
+    padding:20px 25px;
+
+}
+
+.order-summary p{
+
+    font-size:15px;
+    color:#444;
+    padding:6px 0;
+
+}
+
+.order-summary p strong{
+
+    color:#212121;
+    margin-right:6px;
+
+}
+
+.delivery-date{
+
+    color:#6C63FF;
+    font-weight:600;
+
+}
+
+/* ===================================================
+                 ORDER ITEMS TABLE
+=================================================== */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+
+}
+
+thead tr{
+
+    background:#6C63FF;
+    color:#ffffff;
+
+}
+
+th, td{
+
+    padding:14px 16px;
+    text-align:left;
+    font-size:14.5px;
+
+}
+
+tbody tr{
+
+    border-bottom:1px solid #eee;
+
+}
+
+tbody tr:hover{
+
+    background:#F9F9FF;
+
+}
+
+.order-item-product{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+}
+
+.order-item-product img{
+
+    width:55px;
+    height:55px;
+    object-fit:cover;
+    border-radius:8px;
+
+}
+
+.order-item-product span{
+
+    font-weight:500;
+    color:#212121;
+
+}
+
+/* ===================================================
+                 BACK BUTTON
+=================================================== */
+
+.back-btn{
+
+    display:inline-block;
+    margin-top:10px;
+    padding:13px 28px;
+    border-radius:10px;
+
+    background:#6C63FF;
+    color:#ffffff;
+    text-decoration:none;
+    font-weight:600;
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#564DFF;
+    transform:translateY(-2px);
+
+}
+
+/* ===================================================
+                 RESPONSIVE
+=================================================== */
+
+@media(max-width:576px){
+
+    .order-details-container{
+
+        padding:30px 20px;
+
+    }
+
+    th, td{
+
+        padding:10px;
+        font-size:13px;
+
+    }
+
+    .order-item-product img{
+
+        width:42px;
+        height:42px;
+
+    }
+
+}
